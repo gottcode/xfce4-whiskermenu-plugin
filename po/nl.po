@@ -114,11 +114,11 @@ msgstr "Voeg toe aan favorieten"
 
 #: panel-plugin/page.cpp:465
 msgid "Move Up"
-msgstr "Naar boven verplaatsen"
+msgstr "Verplaats naar boven"
 
 #: panel-plugin/page.cpp:478
 msgid "Move Down"
-msgstr "Naar beneden verplaatsen"
+msgstr "Verplaats naar beneden"
 
 #: panel-plugin/page.cpp:495
 msgid "Remove from Favorites"
@@ -146,15 +146,15 @@ msgstr "Toepassing bewerken..."
 
 #: panel-plugin/page.cpp:618
 msgid "Unable to add launcher to desktop."
-msgstr "Kon starter niet toevoegen aan bureaublad."
+msgstr "Kan starter niet toevoegen aan bureaublad."
 
 #: panel-plugin/page.cpp:658 panel-plugin/page.cpp:671
 msgid "Unable to add launcher to panel."
-msgstr "Kon starter niet toevoegen aan werkbalk."
+msgstr "Kan starter niet toevoegen aan werkbalk."
 
 #: panel-plugin/page.cpp:695
 msgid "Unable to edit launcher."
-msgstr "Kon starter niet bewerken."
+msgstr "Kan starter niet bewerken."
 
 #: panel-plugin/plugin.cpp:423
 msgid "Alternate application launcher for Xfce"
@@ -240,7 +240,7 @@ msgstr "Actie '%s' verwijderen?"
 #: panel-plugin/settings-dialog.cpp:293
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "Kon het volgende webadres niet openen: %s"
+msgstr "Kan het volgende webadres niet openen: %s"
 
 #. Add option to show as icons
 #: panel-plugin/settings-dialog.cpp:334
@@ -393,7 +393,7 @@ msgstr "Standaardcategorie"
 #. Add option to switch categories by hovering
 #: panel-plugin/settings-dialog.cpp:877
 msgid "Switch categories by _hovering"
-msgstr "Verwissel van categorie door muispijl erop te laten rusten"
+msgstr "Verwissel van categorie door _zweven met muispijl"
 
 #. Add option to stay when menu loses focus
 #: panel-plugin/settings-dialog.cpp:888
@@ -498,7 +498,7 @@ msgstr "Instellingenbeheer"
 
 #: panel-plugin/settings.cpp:109
 msgid "Failed to open settings manager."
-msgstr "Kon instellingenbeheerder niet openen."
+msgstr "Kon instellingenbeheer niet openen."
 
 #: panel-plugin/settings.cpp:112
 msgid "_Lock Screen"
@@ -631,11 +631,11 @@ msgstr "Opduikmenu in het midden van het scherm"
 
 #: panel-plugin/xfce4-popup-whiskermenu.cpp:112
 msgid "Print available menu instance IDs"
-msgstr "Toon beschikbare instantie-ID's voor het menu"
+msgstr "Toon beschikbare exemplaar-ID's voor het menu"
 
 #: panel-plugin/xfce4-popup-whiskermenu.cpp:113
 msgid "Choose which menu to popup by instance ID"
-msgstr "Kies welk menu er moet opduiken per instantie-ID"
+msgstr "Kies welk menu er moet opduiken per exemplaar-ID"
 
 #: panel-plugin/xfce4-popup-whiskermenu.cpp:114
 msgid "Print version information and exit"
@@ -643,4 +643,4 @@ msgstr "Toon versie-informatie en sluit af"
 
 #: panel-plugin/whiskermenu.desktop.in:5
 msgid "Show a menu to easily access installed applications"
-msgstr "Toon een menu om geïnstalleerde toepassingen eenvoudig op te starten"
+msgstr "Toon een menu om geïnstalleerde toepassingen eenvoudig te starten"
